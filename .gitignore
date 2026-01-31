@@ -1,0 +1,6 @@
+*.out
+*.exe
+*.gch
+.vscode
+.DS_Store
+lab02-main
